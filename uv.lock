@@ -120,7 +120,7 @@ wheels = [
 
 [[package]]
 name = "ape-solidity"
-version = "0.8.6"
+version = "0.8.7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "eth-ape" },
@@ -130,9 +130,9 @@ dependencies = [
     { name = "py-solc-x" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/28/5c/c729079f980eb3dbcbe3f8acbbdcd4764b85422228880b19670259290a0d/ape_solidity-0.8.6.tar.gz", hash = "sha256:1b0450e845982f1e1eaa132e7c307339f857e9c79bf5e608ed6fd0277bffb18e", size = 422231, upload-time = "2026-06-01T19:57:57.66Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/91/25/2b8d448222da59cd9bc298cfe6f17207f88c2f91a2a23426e928baaa707f/ape_solidity-0.8.7.tar.gz", hash = "sha256:dff931f29dcdbb67b0654b486510a99543be210f039647158ab4322337bd5f0e", size = 421669, upload-time = "2026-10-27T21:02:43.163Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8f/cd/41663de8ba1d2a2c219f329f0efaa1c797634fe0a0d459f69f884f20a51c/ape_solidity-0.8.6-py3-none-any.whl", hash = "sha256:6f03b2bcdcb9c0e894e58ea15d0b27ed09e191b54fa815215a59fc745b57c772", size = 30321, upload-time = "2026-06-01T19:57:56.335Z" },
+    { url = "https://files.pythonhosted.org/packages/ac/24/953367ca285e3ec63b7a3148358de620bcb364650a4cd2b24c8b6b1ed912/ape_solidity-0.8.7-py3-none-any.whl", hash = "sha256:571fd5de30b659587cbf103c9e0e98699201822cbab0fff8415ea59ed7fdcd39", size = 29476, upload-time = "2026-10-27T21:02:41.833Z" },
 ]
 
 [[package]]
