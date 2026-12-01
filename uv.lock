@@ -102,7 +102,7 @@ wheels = [
 
 [[package]]
 name = "ape-foundry"
-version = "0.8.12"
+version = "0.8.14"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "eth-ape" },
@@ -113,9 +113,9 @@ dependencies = [
     { name = "web3" },
     { name = "yarl" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0a/6e/8e3f6413439b586fbe0b9792c505a598c4cadeb604e9e2e9c88e808773d0/ape_foundry-0.8.12.tar.gz", hash = "sha256:8de3a4da2c3c25ebf8882b58f3a7b907bd7ce6e98cc348ea65aa0eb7f3f255a4", size = 106280, upload-time = "2026-02-16T21:33:38.276Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/58/c1/0120124b660bb13ffe6ecbd0246f2a87ce1bdc01380e26afd8d3d7946088/ape_foundry-0.8.14.tar.gz", hash = "sha256:5dfbcc463a350e6f8d019f32fb60a465b38abc723d12d573254b38c428837311", size = 104335, upload-time = "2026-11-23T19:42:28.444Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e8/24/8f290a94bcf8e91daa3c0429fd2547fb273086514ef7abf8637a52fa80ed/ape_foundry-0.8.12-py3-none-any.whl", hash = "sha256:511f9eab7de5d144a3e871f5ee8dcae212ac57848061f4ebd40edff8a465a886", size = 19350, upload-time = "2026-02-16T21:33:37.214Z" },
+    { url = "https://files.pythonhosted.org/packages/4e/fc/0bbce343fed79210f03ab24d50890992b113e7c2a63ce26d1f45ebf9d267/ape_foundry-0.8.14-py3-none-any.whl", hash = "sha256:ff4db167bac11de2bea115df66a3cb4a2d676294840b38ed9a03421babe0edc2", size = 19292, upload-time = "2026-11-23T19:42:27.283Z" },
 ]
 
 [[package]]
