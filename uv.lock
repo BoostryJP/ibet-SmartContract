@@ -102,7 +102,7 @@ wheels = [
 
 [[package]]
 name = "ape-foundry"
-version = "0.8.12"
+version = "0.8.14"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "eth-ape" },
@@ -113,9 +113,9 @@ dependencies = [
     { name = "web3" },
     { name = "yarl" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0a/6e/8e3f6413439b586fbe0b9792c505a598c4cadeb604e9e2e9c88e808773d0/ape_foundry-0.8.12.tar.gz", hash = "sha256:8de3a4da2c3c25ebf8882b58f3a7b907bd7ce6e98cc348ea65aa0eb7f3f255a4", size = 106280, upload-time = "2026-02-16T21:33:38.276Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/58/c1/0120124b660bb13ffe6ecbd0246f2a87ce1bdc01380e26afd8d3d7946088/ape_foundry-0.8.14.tar.gz", hash = "sha256:5dfbcc463a350e6f8d019f32fb60a465b38abc723d12d573254b38c428837311", size = 104335, upload-time = "2026-11-23T19:42:28.444Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e8/24/8f290a94bcf8e91daa3c0429fd2547fb273086514ef7abf8637a52fa80ed/ape_foundry-0.8.12-py3-none-any.whl", hash = "sha256:511f9eab7de5d144a3e871f5ee8dcae212ac57848061f4ebd40edff8a465a886", size = 19350, upload-time = "2026-02-16T21:33:37.214Z" },
+    { url = "https://files.pythonhosted.org/packages/4e/fc/0bbce343fed79210f03ab24d50890992b113e7c2a63ce26d1f45ebf9d267/ape_foundry-0.8.14-py3-none-any.whl", hash = "sha256:ff4db167bac11de2bea115df66a3cb4a2d676294840b38ed9a03421babe0edc2", size = 19292, upload-time = "2026-11-23T19:42:27.283Z" },
 ]
 
 [[package]]
@@ -511,7 +511,7 @@ wheels = [
 
 [[package]]
 name = "eth-ape"
-version = "0.8.51"
+version = "0.8.55"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asttokens" },
@@ -550,9 +550,9 @@ dependencies = [
     { name = "watchdog" },
     { name = "web3", extra = ["tester"] },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d3/29/16ed09f699fefef79b60c9125ac7348014f44a0c534e5ab5401975da8721/eth_ape-0.8.51.tar.gz", hash = "sha256:d664197313382a67a9d976fd6b3ef1b81c0198cdb7b53b4bc48de5659eb8dad4", size = 744798, upload-time = "2026-08-22T12:26:06.539Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/dd/c1/0809ba0259efb12f63fdf4cef9dd131b58a3eba4ce7dc2dbf0971a4a789f/eth_ape-0.8.55.tar.gz", hash = "sha256:0137ae02f8729b2e0b70d00fdb609026056ce7da7223b4dc855f544f388ca510", size = 760987, upload-time = "2026-11-23T19:40:23.938Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3c/12/2df0741a108101369b641d989b903feec51cd2663e528982059df54bbab9/eth_ape-0.8.51-py3-none-any.whl", hash = "sha256:2e8f508b0aaa37a3696ef195d1595f99409201c132c22feafaefb7ac7f4b1f05", size = 429531, upload-time = "2026-08-22T12:26:04.519Z" },
+    { url = "https://files.pythonhosted.org/packages/d1/4b/9609d5dac597a1acc11c36bb515edd34eec893b15c53bb9e1cb11996861f/eth_ape-0.8.55-py3-none-any.whl", hash = "sha256:cb5d01b5c93bdd252e885aab93c9279b02e86553ee8368621d793ba9b6feabb5", size = 437508, upload-time = "2026-11-23T19:40:22.432Z" },
 ]
 
 [[package]]
@@ -714,7 +714,7 @@ wheels = [
 
 [[package]]
 name = "evm-trace"
-version = "0.2.6"
+version = "0.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cchecksum" },
@@ -724,9 +724,9 @@ dependencies = [
     { name = "py-evm" },
     { name = "pydantic" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/26/54/582da8e2b3785fc6579f4a269944fc459cd96e57cc5d10d29e891f519881/evm_trace-0.2.6.tar.gz", hash = "sha256:718159ddc630575d86affff5f79b5a1173fba0fa1c3b3dc91c1caaabb9e14276", size = 773270, upload-time = "2025-05-22T20:44:40.177Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/63/8f/c14b66e1499b82c5462dd5d855db946691ddb512f260df6835be66a14fb6/evm_trace-0.3.0.tar.gz", hash = "sha256:7984a635e86e5681e8913d04161476b2336f886ad65496c456014f63228dc820", size = 939849, upload-time = "2026-09-14T19:44:25.076Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b9/48/804039d062e6f13ed12d0ec54459d84b67c969f7fb8274829338c759c82a/evm_trace-0.2.6-py3-none-any.whl", hash = "sha256:9a7302c82875f0fbc3208f6a29c30c2b2e239863ca18c12190337318b12dc305", size = 21130, upload-time = "2025-05-22T20:44:39.065Z" },
+    { url = "https://files.pythonhosted.org/packages/36/f2/1a2eb1e9184353d9a7e324f0c497f9e803d41ca906bf69d95775083fb7b9/evm_trace-0.3.0-py3-none-any.whl", hash = "sha256:539e0c5a0a534c244d541b998b6c0da86ea7b54cc153a9f8bcae5baf34bbb078", size = 23958, upload-time = "2026-09-14T19:44:23.486Z" },
 ]
 
 [[package]]
